@@ -11,4 +11,4 @@ redirect_from:
 
 Find my CV below: 
 
-<object data="../assets/CV_Aug26.pdf" width="1000" height="1000" type='application/pdf'></object>
+<object data="../assets/CV_Dec26.pdf" width="1000" height="1000" type='application/pdf'></object>
